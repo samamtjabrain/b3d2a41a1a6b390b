@@ -1,0 +1,417 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 766
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,1.27,1.06,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:47.04,0:00:49.48,Default,,0,0,0,,My fellow operatives and\Ncomrades in Kiddom,
+Dialogue: 0,0:00:49.84,0:00:51.44,Default,,0,0,0,,as Numbuh 362,
+Dialogue: 0,0:00:51.60,0:00:53.12,Default,,0,0,0,,supreme Kids Next Door leader,
+Dialogue: 0,0:00:53.24,0:00:55.96,Default,,0,0,0,,it is my great honour to\Nwelcome you to...
+Dialogue: 0,0:00:56.08,0:00:58.28,Default,,0,0,0,,Cadets Next Door graduation!
+Dialogue: 0,0:01:01.32,0:01:03.20,Default,,0,0,0,,Conducting each new\Ngroup of cadets...
+Dialogue: 0,0:01:03.96,0:01:05.00,Default,,0,0,0,,Kids Next Door is...
+Dialogue: 0,0:01:05.12,0:01:06.40,Default,,0,0,0,,What's the matter, Tommy?
+Dialogue: 0,0:01:06.92,0:01:09.52,Default,,0,0,0,,This is supposed to be the\Nbest day of my life,
+Dialogue: 0,0:01:09.80,0:01:11.08,Default,,0,0,0,,but my stupid brother
+Dialogue: 0,0:01:11.20,0:01:13.40,Default,,0,0,0,,and his stupid friends\Nwon't even show up.
+Dialogue: 0,0:01:13.56,0:01:14.92,Default,,0,0,0,,They're probably all off having
+Dialogue: 0,0:01:15.04,0:01:18.08,Default,,0,0,0,,a "we don't like Tommy"\Nice cream party or something.
+Dialogue: 0,0:01:18.20,0:01:21.52,Default,,0,0,0,,Unfortunately, due to the\Nrecent theft of the essential
+Dialogue: 0,0:01:21.64,0:01:24.12,Default,,0,0,0,,KND code module while a certain
+Dialogue: 0,0:01:24.24,0:01:26.24,Default,,0,0,0,,operative was having a slumber party
+Dialogue: 0,0:01:26.36,0:01:27.36,Default,,0,0,0,,instead of guarding it,
+Dialogue: 0,0:01:27.64,0:01:30.20,Default,,0,0,0,,we can't technically induct\Nour graduated cadets
+Dialogue: 0,0:01:30.32,0:01:32.48,Default,,0,0,0,,into the super incredibly\Nbig computer-mabob.
+Dialogue: 0,0:01:32.60,0:01:34.60,Default,,0,0,0,,I wouldn't be too sure about that.
+Dialogue: 0,0:01:35.00,0:01:37.52,Default,,0,0,0,,We came to see my\Nlittle brother graduate.
+Dialogue: 0,0:01:37.64,0:01:40.88,Default,,0,0,0,,So, we thought we'd bring\Na little graduation gift,
+Dialogue: 0,0:01:41.00,0:01:42.48,Default,,0,0,0,,courtesy of the defeated
+Dialogue: 0,0:01:42.60,0:01:44.08,Default,,0,0,0,,children from down the lane.
+Dialogue: 0,0:01:44.48,0:01:46.20,Default,,0,0,0,,And what a gift it is.
+Dialogue: 0,0:01:46.92,0:01:48.72,Default,,0,0,0,,Kids Next Door code module.
+Dialogue: 0,0:01:48.84,0:01:50.12,Default,,0,0,0,,Connection verified.
+Dialogue: 0,0:01:53.08,0:01:54.12,Default,,0,0,0,,Well, then,
+Dialogue: 0,0:01:54.60,0:01:56.04,Default,,0,0,0,,we might as well start with...
+Dialogue: 0,0:01:56.40,0:01:57.64,Default,,0,0,0,,Tommy Gilligan.
+Dialogue: 0,0:01:58.84,0:02:00.00,Default,,0,0,0,,Wish me l-luck.
+Dialogue: 0,0:02:01.88,0:02:03.60,Default,,0,0,0,,Tommy, do you swear to battle
+Dialogue: 0,0:02:03.72,0:02:05.32,Default,,0,0,0,,adult tyranny without cause,
+Dialogue: 0,0:02:05.44,0:02:07.40,Default,,0,0,0,,without fail, and without rest,
+Dialogue: 0,0:02:07.60,0:02:08.56,Default,,0,0,0,,except for cookie breaks?
+Dialogue: 0,0:02:08.68,0:02:11.88,Default,,0,0,0,,Cross my heart and hope to die.
+Dialogue: 0,0:02:12.04,0:02:12.72,Default,,0,0,0,,Very well.
+Dialogue: 0,0:02:12.84,0:02:14.92,Default,,0,0,0,,You may now insert\Nyour genetic material
+Dialogue: 0,0:02:15.04,0:02:16.80,Default,,0,0,0,,into the code module\Nand register with the
+Dialogue: 0,0:02:16.92,0:02:18.88,Default,,0,0,0,,super incredibly big computer-mabob.
+Dialogue: 0,0:02:25.80,0:02:28.44,Default,,0,0,0,,With this booger, I do hereby
+Dialogue: 0,0:02:28.56,0:02:30.68,Default,,0,0,0,,eagerly enter the grand tree house
+Dialogue: 0,0:02:30.80,0:02:32.28,Default,,0,0,0,,of The Kids Next Door.
+Dialogue: 0,0:02:32.48,0:02:35.84,Default,,0,0,0,,If I do not live up to\NThe Kids Next Door code of bravery,
+Dialogue: 0,0:02:36.00,0:02:39.16,Default,,0,0,0,,strength, and all-night\Nchocolate milkshake parties,
+Dialogue: 0,0:02:39.28,0:02:41.12,Default,,0,0,0,,let this booger be replaced
+Dialogue: 0,0:02:41.48,0:02:43.72,Default,,0,0,0,,by another worthier kid's booger,
+Dialogue: 0,0:02:43.84,0:02:47.76,Default,,0,0,0,,and banish me from\NThe Kids Next Door forever!
+Dialogue: 0,0:02:48.00,0:02:50.60,Default,,0,0,0,,I choose the code name...
+Dialogue: 0,0:02:51.20,0:02:52.76,Default,,0,0,0,,Numbuh T!
+Dialogue: 0,0:02:54.48,0:02:56.84,Default,,0,0,0,,T's not a number, loser!
+Dialogue: 0,0:02:57.20,0:02:59.80,Default,,0,0,0,,But I want to be Numbuh T!
+Dialogue: 0,0:03:00.00,0:03:02.48,Default,,0,0,0,,I wanna, I wanna, I wanna!\NI wanna be T!
+Dialogue: 0,0:03:02.60,0:03:04.20,Default,,0,0,0,,Genetic material accepted.
+Dialogue: 0,0:03:04.44,0:03:05.44,Default,,0,0,0,,Commencing upload to
+Dialogue: 0,0:03:05.56,0:03:07.56,Default,,0,0,0,,super incredibly big computer-mabob.
+Dialogue: 0,0:03:10.00,0:03:12.68,Default,,0,0,0,,Welcome to\NThe Kids Next Door, operative...
+Dialogue: 0,0:03:12.80,0:03:13.84,Default,,0,0,0,,Numbuh T.
+Dialogue: 0,0:03:13.96,0:03:14.88,Default,,0,0,0,,You shall serve kids
+Dialogue: 0,0:03:15.00,0:03:17.64,Default,,0,0,0,,everywhere from your\Ntree house headquarters in...
+Dialogue: 0,0:03:17.76,0:03:18.72,Default,,0,0,0,,sector V.
+Dialogue: 0,0:03:19.20,0:03:21.08,Default,,0,0,0,,Welcome to The Kids Next Door,
+Dialogue: 0,0:03:21.20,0:03:23.56,Default,,0,0,0,,Numbuh, uh, T.
+Dialogue: 0,0:03:28.16,0:03:29.08,Default,,0,0,0,,All right!
+Dialogue: 0,0:03:29.44,0:03:32.88,Default,,0,0,0,,That pip-squeak got dumped\Nall the way in sector V!
+Dialogue: 0,0:03:33.20,0:03:35.76,Default,,0,0,0,,What kind of a lame-o post is that?
+Dialogue: 0,0:03:35.88,0:03:38.60,Default,,0,0,0,,We're sector V, Einstein.
+Dialogue: 0,0:03:39.00,0:03:39.72,Default,,0,0,0,,Oh.
+Dialogue: 0,0:03:39.84,0:03:40.80,Default,,0,0,0,,Thanks, everybody.
+Dialogue: 0,0:03:41.16,0:03:44.20,Default,,0,0,0,,I waited all my life for this day...
+Dialogue: 0,0:03:44.36,0:03:47.36,Default,,0,0,0,,the day when\NI'd become a totally cool...
+Dialogue: 0,0:03:47.92,0:03:49.80,Default,,0,0,0,,So, the little brat who
+Dialogue: 0,0:03:49.92,0:03:51.80,Default,,0,0,0,,thwarted me earlier has finally
+Dialogue: 0,0:03:51.92,0:03:55.64,Default,,0,0,0,,joined his friends'\Nclubby-wubby just in time
+Dialogue: 0,0:03:55.76,0:03:58.08,Default,,0,0,0,,for its utter destruction.
+Dialogue: 0,0:03:58.60,0:04:01.24,Default,,0,0,0,,Isn't that right,\Nmy delightful children?
+Dialogue: 0,0:04:01.92,0:04:04.60,Default,,0,0,0,,Yes, father.
+Dialogue: 0,0:04:14.16,0:04:15.84,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:04:18.08,0:04:18.88,Default,,0,0,0,,Ben?
+Dialogue: 0,0:04:20.48,0:04:22.20,Default,,0,0,0,,Bad dog. Bad.
+Dialogue: 0,0:04:22.44,0:04:25.72,Default,,0,0,0,,I said bad... dog?
+Dialogue: 0,0:04:27.16,0:04:32.72,Default,,0,0,0,,You... just made a big mistake,
+Dialogue: 0,0:04:32.96,0:04:34.40,Default,,0,0,0,,young man!
+Dialogue: 0,0:04:34.80,0:04:37.36,Default,,0,0,0,,A big mistake!
+Dialogue: 0,0:04:44.16,0:04:46.56,Default,,0,0,0,,You'll find as you progress\Nin The Kids Next Door
+Dialogue: 0,0:04:46.68,0:04:48.24,Default,,0,0,0,,that the rewards grow as you do.
+Dialogue: 0,0:04:48.36,0:04:49.36,Default,,0,0,0,,Isn't this great?
+Dialogue: 0,0:04:49.48,0:04:50.80,Default,,0,0,0,,I'm finally a Kid Next Door,
+Dialogue: 0,0:04:50.92,0:04:52.96,Default,,0,0,0,,and I'm in the coolest sector ever!
+Dialogue: 0,0:04:53.12,0:04:54.56,Default,,0,0,0,,I'm going to get\Na room next to Numbuh 1,
+Dialogue: 0,0:04:54.68,0:04:56.08,Default,,0,0,0,,and we'll hang out all the time
+Dialogue: 0,0:04:56.20,0:04:58.08,Default,,0,0,0,,and play games and fight bad guys!
+Dialogue: 0,0:04:58.20,0:04:59.28,Default,,0,0,0,,Pow! Bam! Boom!
+Dialogue: 0,0:04:59.40,0:05:00.60,Default,,0,0,0,,And everything!
+Dialogue: 0,0:05:00.72,0:05:01.84,Default,,0,0,0,,What do you say to that, huh?
+Dialogue: 0,0:05:01.96,0:05:02.84,Default,,0,0,0,,Huh? Huh?
+Dialogue: 0,0:05:04.48,0:05:05.20,Default,,0,0,0,,What?
+Dialogue: 0,0:05:05.32,0:05:07.20,Default,,0,0,0,,It's not my fault he's my brother.
+Dialogue: 0,0:05:07.32,0:05:10.40,Default,,0,0,0,,Attention, newbies!\NThis is Numbuh 88.
+Dialogue: 0,0:05:10.52,0:05:12.60,Default,,0,0,0,,Father's device is operational!
+Dialogue: 0,0:05:12.72,0:05:15.04,Default,,0,0,0,,He's got the... ayy, no, no, no.
+Dialogue: 0,0:05:18.88,0:05:20.48,Default,,0,0,0,,We've lost the signal!
+Dialogue: 0,0:05:20.60,0:05:22.92,Default,,0,0,0,,Kids Next Door, battle stations!
+Dialogue: 0,0:05:25.08,0:05:26.96,Default,,0,0,0,,Sector V, you're with me.
+Dialogue: 0,0:05:27.48,0:05:29.76,Default,,0,0,0,,Oh, my first mission!
+Dialogue: 0,0:05:29.96,0:05:32.20,Default,,0,0,0,,Hey, wait for me!
+Dialogue: 0,0:05:35.92,0:05:38.36,Default,,0,0,0,,Let's go, let's go, let's go!
+Dialogue: 0,0:05:38.48,0:05:39.96,Default,,0,0,0,,Lock and load, you babies!
+Dialogue: 0,0:05:40.08,0:05:43.68,Default,,0,0,0,,I want 17 kids on every wing\Nin this 2-5-4 fleet.
+Dialogue: 0,0:05:43.80,0:05:45.08,Default,,0,0,0,,Do you get me?
+Dialogue: 0,0:05:45.20,0:05:46.48,Default,,0,0,0,,We get you, sir.
+Dialogue: 0,0:05:46.60,0:05:49.36,Default,,0,0,0,,It's another glorious day in\NThe Kids Next Door.
+Dialogue: 0,0:05:49.48,0:05:52.12,Default,,0,0,0,,A day in the KND is\Na day out of school.
+Dialogue: 0,0:05:52.24,0:05:54.96,Default,,0,0,0,,Every meal is ice cream,\Nevery show's a cartoon,
+Dialogue: 0,0:05:55.08,0:05:57.04,Default,,0,0,0,,every formation's a dodge-ball game.
+Dialogue: 0,0:05:57.16,0:05:59.92,Default,,0,0,0,,I love The Kids Next Door!
+Dialogue: 0,0:06:15.92,0:06:17.68,Default,,0,0,0,,All batteries on my mark.
+Dialogue: 0,0:06:18.28,0:06:19.52,Default,,0,0,0,,Fire!
+Dialogue: 0,0:06:24.72,0:06:25.76,Default,,0,0,0,,It's no good, sir.
+Dialogue: 0,0:06:25.88,0:06:26.88,Default,,0,0,0,,The mansion's armoured up.
+Dialogue: 0,0:06:27.00,0:06:29.20,Default,,0,0,0,,Then let's give them a taste\Nof our missiles.
+Dialogue: 0,0:06:43.24,0:06:45.28,Default,,0,0,0,,Let's go, go, go!
+Dialogue: 0,0:06:45.40,0:06:48.72,Default,,0,0,0,,Victory for attack time!
+Dialogue: 0,0:06:53.48,0:06:54.32,Default,,0,0,0,,Target sighted.
+Dialogue: 0,0:06:54.52,0:06:55.88,Default,,0,0,0,,Get 'em. Let's go!
+Dialogue: 0,0:07:01.36,0:07:02.84,Default,,0,0,0,,This is Numbuh 86.
+Dialogue: 0,0:07:03.00,0:07:04.72,Default,,0,0,0,,I'd say,\Nwe've got their attention...
+Dialogue: 0,0:07:05.48,0:07:07.76,Default,,0,0,0,,but we don't know how long\Nwe can hold them back!
+Dialogue: 0,0:07:07.96,0:07:08.80,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:07:08.92,0:07:09.84,Default,,0,0,0,,We'll make it count.
+Dialogue: 0,0:07:09.96,0:07:11.64,Default,,0,0,0,,Okay, people, listen up.
+Dialogue: 0,0:07:12.04,0:07:14.00,Default,,0,0,0,,Numbuh 88 is undercover,\Nchecking out
+Dialogue: 0,0:07:14.12,0:07:15.12,Default,,0,0,0,,a rumour that father was
+Dialogue: 0,0:07:15.24,0:07:18.80,Default,,0,0,0,,turning his entire mansion into\Na single, huge, weapons system.
+Dialogue: 0,0:07:19.04,0:07:19.96,Default,,0,0,0,,Knowing father,
+Dialogue: 0,0:07:20.08,0:07:22.68,Default,,0,0,0,,it must be a device\Nto turn us all into adults.
+Dialogue: 0,0:07:23.08,0:07:23.96,Default,,0,0,0,,Exactly.
+Dialogue: 0,0:07:24.08,0:07:26.40,Default,,0,0,0,,I'm sending your team\Nin to take out that device.
+Dialogue: 0,0:07:26.88,0:07:28.52,Default,,0,0,0,,Don't take chances\Non this one, guys.
+Dialogue: 0,0:07:28.64,0:07:30.48,Default,,0,0,0,,Gear up in your birthday suits.
+Dialogue: 0,0:07:40.52,0:07:41.32,Default,,0,0,0,,What?
+Dialogue: 0,0:07:41.52,0:07:44.04,Default,,0,0,0,,She meant these birthday suits,\NTommy...
+Dialogue: 0,0:07:44.16,0:07:45.96,Default,,0,0,0,,the kind that keep you from ageing.
+Dialogue: 0,0:07:46.08,0:07:47.92,Default,,0,0,0,,Well, how am I supposed\Nto know that?
+Dialogue: 0,0:07:48.20,0:07:49.16,Default,,0,0,0,,I'm new here.
+Dialogue: 0,0:07:49.52,0:07:50.20,Default,,0,0,0,,That's okay.
+Dialogue: 0,0:07:50.32,0:07:52.00,Default,,0,0,0,,We didn't have a suit\Nfor you yet, anyway.
+Dialogue: 0,0:07:52.12,0:07:54.28,Default,,0,0,0,,Just stay here and cover our rear.
+Dialogue: 0,0:07:54.56,0:07:57.08,Default,,0,0,0,,He should cover his own rear,\Nwhile he's at it.
+Dialogue: 0,0:08:02.52,0:08:03.76,Default,,0,0,0,,Nu... Numbuh T!
+Dialogue: 0,0:08:04.20,0:08:06.84,Default,,0,0,0,,I, uh, I-I need to attend\Nto the troops.
+Dialogue: 0,0:08:06.96,0:08:07.76,Default,,0,0,0,,Carry on.
+Dialogue: 0,0:08:08.12,0:08:09.72,Default,,0,0,0,,Stupid officers.
+Dialogue: 0,0:08:10.12,0:08:11.92,Default,,0,0,0,,I'm a graduated operative.
+Dialogue: 0,0:08:12.16,0:08:14.28,Default,,0,0,0,,I'm just as good as any of them!
+Dialogue: 0,0:08:14.40,0:08:16.48,Default,,0,0,0,,It would serve them right\Nif I went off and
+Dialogue: 0,0:08:16.60,0:08:19.32,Default,,0,0,0,,saved the day all by myself.
+Dialogue: 0,0:08:21.24,0:08:22.12,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:08:36.72,0:08:39.08,Default,,0,0,0,,Our guests have arrived.
+Dialogue: 0,0:08:39.52,0:08:42.12,Default,,0,0,0,,Go forth and supervise the battle,
+Dialogue: 0,0:08:42.24,0:08:43.80,Default,,0,0,0,,my delightful children.
+Dialogue: 0,0:08:43.92,0:08:46.24,Default,,0,0,0,,I wish to give sector V
+Dialogue: 0,0:08:46.36,0:08:49.40,Default,,0,0,0,,the benefit of my full attention.
+Dialogue: 0,0:08:53.28,0:08:53.96,Default,,0,0,0,,Watch it.
+Dialogue: 0,0:08:54.08,0:08:56.52,Default,,0,0,0,,The agingisation device\Nshould be around here.
+Dialogue: 0,0:08:56.76,0:08:59.28,Default,,0,0,0,,- Where?\N- I can't see anything!
+Dialogue: 0,0:09:00.12,0:09:02.56,Default,,0,0,0,,Oh, that's a lot b-- ahhh!
+Dialogue: 0,0:09:02.72,0:09:06.16,Default,,0,0,0,,Hello and goodbye!
+Dialogue: 0,0:09:10.28,0:09:11.96,Default,,0,0,0,,I'm coming, guys!
+Dialogue: 0,0:09:17.32,0:09:20.72,Default,,0,0,0,,I'm so very glad\Nyou could visit me today
+Dialogue: 0,0:09:21.04,0:09:22.92,Default,,0,0,0,,because I want to\Nshow you something that
+Dialogue: 0,0:09:23.04,0:09:25.72,Default,,0,0,0,,will change your lives forever!
+Dialogue: 0,0:09:27.88,0:09:28.76,Default,,0,0,0,,Kids Next Door,
+Dialogue: 0,0:09:28.88,0:09:30.56,Default,,0,0,0,,activate your birthday suits...
+Dialogue: 0,0:09:30.68,0:09:32.16,Default,,0,0,0,,full protective power.
+Dialogue: 0,0:09:33.44,0:09:34.80,Default,,0,0,0,,Tough luck, father.
+Dialogue: 0,0:09:34.92,0:09:37.56,Default,,0,0,0,,Our 2x4 technology makes us immune
+Dialogue: 0,0:09:37.68,0:09:40.00,Default,,0,0,0,,to any kind of ray-based\Nageing effect.
+Dialogue: 0,0:09:40.80,0:09:41.72,Default,,0,0,0,,Yes!
+Dialogue: 0,0:09:42.04,0:09:43.72,Default,,0,0,0,,I'm impressed.
+Dialogue: 0,0:09:43.84,0:09:45.40,Default,,0,0,0,,Or, rather, I would be
+Dialogue: 0,0:09:45.52,0:09:48.48,Default,,0,0,0,,if I had wanted to change your ages!
+Dialogue: 0,0:09:48.72,0:09:51.76,Default,,0,0,0,,If? If this thing\Ndoesn't change ages,
+Dialogue: 0,0:09:51.96,0:09:53.00,Default,,0,0,0,,then what in the he...
+Dialogue: 0,0:10:00.32,0:10:02.64,Default,,0,0,0,,Why would I want you brats to
+Dialogue: 0,0:10:02.76,0:10:05.36,Default,,0,0,0,,join me in glorious adulthood?
+Dialogue: 0,0:10:06.12,0:10:08.52,Default,,0,0,0,,You've annoyed me enough\Nas little children.
+Dialogue: 0,0:10:08.84,0:10:11.72,Default,,0,0,0,,Uh, Numbuh 1, uh...
+Dialogue: 0,0:10:12.48,0:10:14.08,Default,,0,0,0,,this doesn't look so...
+Dialogue: 0,0:10:17.92,0:10:20.60,Default,,0,0,0,,Ohhh! That's horrible!
+Dialogue: 0,0:10:20.72,0:10:21.52,Default,,0,0,0,,Horrible?
+Dialogue: 0,0:10:21.84,0:10:22.72,Default,,0,0,0,,Adorable!
+Dialogue: 0,0:10:22.84,0:10:24.76,Default,,0,0,0,,Hey, that rhymes!
+Dialogue: 0,0:10:32.72,0:10:34.84,Default,,0,0,0,,Um, can't we work something...
+Dialogue: 0,0:10:40.72,0:10:42.80,Default,,0,0,0,,Hoagie!
+Dialogue: 0,0:10:43.12,0:10:45.04,Default,,0,0,0,,I don't know how you did this,\Nfather,
+Dialogue: 0,0:10:45.16,0:10:46.28,Default,,0,0,0,,but we'll stop you.
+Dialogue: 0,0:10:46.40,0:10:48.32,Default,,0,0,0,,The Kids Next Door never quit.
+Dialogue: 0,0:10:56.52,0:10:58.00,Default,,0,0,0,,No-o-o-o-o!
+Dialogue: 0,0:11:05.16,0:11:07.12,Default,,0,0,0,,Keep firing, soldiers!
+Dialogue: 0,0:11:07.24,0:11:08.52,Default,,0,0,0,,Give 'em heck!
+Dialogue: 0,0:11:15.28,0:11:17.68,Default,,0,0,0,,Splatification missiles, fire!
+Dialogue: 0,0:11:20.12,0:11:22.32,Default,,0,0,0,,We can't hold them off forever, sir!
+Dialogue: 0,0:11:22.72,0:11:26.64,Default,,0,0,0,,Numbuh 362, we can't stop\Nfather's knightamatons!
+Dialogue: 0,0:11:26.76,0:11:27.80,Default,,0,0,0,,Hold your position.
+Dialogue: 0,0:11:27.92,0:11:30.20,Default,,0,0,0,,I sent in our best team\Nto infiltrate the mansion.
+Dialogue: 0,0:11:30.32,0:11:31.88,Default,,0,0,0,,Who did you send in?
+Dialogue: 0,0:11:32.00,0:11:34.48,Default,,0,0,0,,Numbers 1 through 5 of sector V.
+Dialogue: 0,0:11:35.28,0:11:36.56,Default,,0,0,0,,We're doomed.
+Dialogue: 0,0:11:47.28,0:11:48.20,Default,,0,0,0,,Oh, man.
+Dialogue: 0,0:11:48.36,0:11:51.04,Default,,0,0,0,,Father's turned\NThe Kids Next Door into animals!
+Dialogue: 0,0:12:00.08,0:12:01.48,Default,,0,0,0,,I got to tell the others at once!
+Dialogue: 0,0:12:01.60,0:12:04.12,Default,,0,0,0,,Watch where you're going,\Nyou little brat.
+Dialogue: 0,0:12:04.32,0:12:05.00,Default,,0,0,0,,Hey!
+Dialogue: 0,0:12:05.12,0:12:06.68,Default,,0,0,0,,I'm Kids Next Door now,
+Dialogue: 0,0:12:06.92,0:12:08.72,Default,,0,0,0,,so that's big brat to you,
+Dialogue: 0,0:12:08.88,0:12:11.60,Default,,0,0,0,,delightful children\Nfrom down the block!
+Dialogue: 0,0:12:11.72,0:12:14.12,Default,,0,0,0,,That's down the lane.
+Dialogue: 0,0:12:14.40,0:12:15.96,Default,,0,0,0,,Oh, whatever.
+Dialogue: 0,0:12:16.12,0:12:18.44,Default,,0,0,0,,Listen, I'd love to stay and chat,
+Dialogue: 0,0:12:18.72,0:12:21.72,Default,,0,0,0,,but I can't talk to animals.
+Dialogue: 0,0:12:22.24,0:12:23.28,Default,,0,0,0,,What are you...
+Dialogue: 0,0:12:24.88,0:12:27.96,Default,,0,0,0,,Tommy, you're a geniu... huh?
+Dialogue: 0,0:12:28.08,0:12:29.00,Default,,0,0,0,,Ohh.
+Dialogue: 0,0:12:29.12,0:12:31.00,Default,,0,0,0,,You didn't know?
+Dialogue: 0,0:12:31.12,0:12:33.00,Default,,0,0,0,,The animalisation effect
+Dialogue: 0,0:12:33.12,0:12:36.68,Default,,0,0,0,,only works on\NKids Next Door operatives.
+Dialogue: 0,0:12:37.28,0:12:38.20,Default,,0,0,0,,But-but-but...
+Dialogue: 0,0:12:38.72,0:12:40.40,Default,,0,0,0,,how can it tell the difference?
+Dialogue: 0,0:12:40.52,0:12:41.48,Default,,0,0,0,,Who cares?
+Dialogue: 0,0:12:41.68,0:12:44.20,Default,,0,0,0,,Father has thought of everything.
+Dialogue: 0,0:12:44.72,0:12:48.16,Default,,0,0,0,,So, let's talk turkey, turkey.
+Dialogue: 0,0:12:56.12,0:12:57.20,Default,,0,0,0,,Hold up, shorty.
+Dialogue: 0,0:12:57.32,0:12:58.28,Default,,0,0,0,,There's no time.
+Dialogue: 0,0:12:58.40,0:13:00.16,Default,,0,0,0,,It's Father and he's mean.\NHe has a ray.
+Dialogue: 0,0:13:00.28,0:13:01.48,Default,,0,0,0,,He'll change us all to animals!
+Dialogue: 0,0:13:01.60,0:13:03.24,Default,,0,0,0,,They got sick of me\Nand my brother...
+Dialogue: 0,0:13:03.40,0:13:05.04,Default,,0,0,0,,Get a hold of yourself, kid!
+Dialogue: 0,0:13:05.16,0:13:07.16,Default,,0,0,0,,Look, I know it's your first day
+Dialogue: 0,0:13:07.28,0:13:08.44,Default,,0,0,0,,and all, but you don't have to
+Dialogue: 0,0:13:08.56,0:13:10.60,Default,,0,0,0,,start running around like a turkey!
+Dialogue: 0,0:13:14.84,0:13:16.40,Default,,0,0,0,,Well, that figures.
+Dialogue: 0,0:13:16.52,0:13:18.24,Default,,0,0,0,,So, want to run away screaming?
+Dialogue: 0,0:13:18.36,0:13:19.20,Default,,0,0,0,,After you.
+Dialogue: 0,0:13:32.76,0:13:34.24,Default,,0,0,0,,Full retreat!
+Dialogue: 0,0:13:34.56,0:13:35.68,Default,,0,0,0,,Full re... ugh!
+Dialogue: 0,0:13:40.08,0:13:42.08,Default,,0,0,0,,Hold on. I got you.
+Dialogue: 0,0:13:47.32,0:13:49.00,Default,,0,0,0,,Run, children.
+Dialogue: 0,0:13:49.24,0:13:51.56,Default,,0,0,0,,Run like animals.
+Dialogue: 0,0:13:57.32,0:13:58.64,Default,,0,0,0,,Okay, Kids Next Door,
+Dialogue: 0,0:13:58.96,0:14:01.24,Default,,0,0,0,,that animal ray thing\Nwill be here any minute.
+Dialogue: 0,0:14:01.36,0:14:03.32,Default,,0,0,0,,We need a plan to save the few
+Dialogue: 0,0:14:03.44,0:14:06.88,Default,,0,0,0,,remaining Kids Next Door\Nfrom becoming... this.
+Dialogue: 0,0:14:08.20,0:14:10.48,Default,,0,0,0,,I think we might be able to\Nreconfigure our remaining
+Dialogue: 0,0:14:10.60,0:14:13.40,Default,,0,0,0,,birthday suits to nullify\Nthe animalisation effects.
+Dialogue: 0,0:14:13.52,0:14:14.44,Default,,0,0,0,,So what?
+Dialogue: 0,0:14:14.72,0:14:17.00,Default,,0,0,0,,We'll just get\Nour butts kicked again.
+Dialogue: 0,0:14:17.12,0:14:19.20,Default,,0,0,0,,Maybe, but we'll be destroyed
+Dialogue: 0,0:14:19.32,0:14:20.68,Default,,0,0,0,,for certain if we do nothing.
+Dialogue: 0,0:14:20.92,0:14:23.24,Default,,0,0,0,,I want those suits reconfigured now.
+Dialogue: 0,0:14:23.36,0:14:25.08,Default,,0,0,0,,We're going back and showing father
+Dialogue: 0,0:14:25.20,0:14:27.00,Default,,0,0,0,,what happens when you make a monkey
+Dialogue: 0,0:14:27.12,0:14:28.96,Default,,0,0,0,,out of The Kids Next Door!
+Dialogue: 0,0:14:34.72,0:14:37.64,Default,,0,0,0,,Tommy, I'm sorry about\Nyour brother and his teammates.
+Dialogue: 0,0:14:37.80,0:14:40.60,Default,,0,0,0,,This was supposed to be\Nthe best day of my life.
+Dialogue: 0,0:14:40.72,0:14:43.44,Default,,0,0,0,,I was going to be in The Kids\NNext Door with my big brother.
+Dialogue: 0,0:14:43.96,0:14:44.88,Default,,0,0,0,,But now...
+Dialogue: 0,0:14:45.40,0:14:47.40,Default,,0,0,0,,I don't care about any of that.
+Dialogue: 0,0:14:48.08,0:14:50.56,Default,,0,0,0,,I just want my big brother back.
+Dialogue: 0,0:14:50.72,0:14:51.76,Default,,0,0,0,,Don't worry, Tommy.
+Dialogue: 0,0:14:51.92,0:14:54.00,Default,,0,0,0,,We'll get sector V back\Nto their normal selves,
+Dialogue: 0,0:14:54.32,0:14:56.04,Default,,0,0,0,,because we're Kids Next Door,
+Dialogue: 0,0:14:56.16,0:14:57.48,Default,,0,0,0,,and we don't quit!
+Dialogue: 0,0:14:57.60,0:14:59.20,Default,,0,0,0,,Captain, we're good to go.
+Dialogue: 0,0:14:59.32,0:15:00.12,Default,,0,0,0,,All right, then.
+Dialogue: 0,0:15:00.52,0:15:03.12,Default,,0,0,0,,Kids Next Door, battle stations.
+Dialogue: 0,0:15:12.92,0:15:15.52,Default,,0,0,0,,Hey, where's my birthday suit?
+Dialogue: 0,0:15:15.72,0:15:16.72,Default,,0,0,0,,I'm sorry, Tommy.
+Dialogue: 0,0:15:17.00,0:15:18.00,Default,,0,0,0,,We don't have enough suits
+Dialogue: 0,0:15:18.12,0:15:19.68,Default,,0,0,0,,and I'm going to need\Nas much experience
+Dialogue: 0,0:15:19.80,0:15:21.08,Default,,0,0,0,,as I can get on this mission.
+Dialogue: 0,0:15:21.20,0:15:22.20,Default,,0,0,0,,No fair!
+Dialogue: 0,0:15:22.52,0:15:24.52,Default,,0,0,0,,I got a score to settle, too!
+Dialogue: 0,0:15:24.64,0:15:25.72,Default,,0,0,0,,Like I said, Tommy,
+Dialogue: 0,0:15:25.96,0:15:26.92,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:15:29.88,0:15:32.60,Default,,0,0,0,,Captain, we're 10 seconds away\Nfrom the ray's sphere.
+Dialogue: 0,0:15:32.72,0:15:35.52,Default,,0,0,0,,Okay, Kids Next Door,\Nactivate birthday suits.
+Dialogue: 0,0:15:36.88,0:15:38.04,Default,,0,0,0,,Here we go!
+Dialogue: 0,0:15:41.16,0:15:42.04,Default,,0,0,0,,It's working.
+Dialogue: 0,0:15:42.20,0:15:43.96,Default,,0,0,0,,The suits are actually working.
+Dialogue: 0,0:15:46.32,0:15:47.00,Default,,0,0,0,,What was that?
+Dialogue: 0,0:15:47.12,0:15:48.32,Default,,0,0,0,,I... I don't... I...
+Dialogue: 0,0:15:49.56,0:15:51.20,Default,,0,0,0,,Moo-o-o-o-o-o!
+Dialogue: 0,0:15:53.68,0:15:55.20,Default,,0,0,0,,Low frequency. Remodulate...
+Dialogue: 0,0:16:08.00,0:16:09.72,Default,,0,0,0,,Stupid, 'I'm going to transform'
+Dialogue: 0,0:16:09.84,0:16:12.52,Default,,0,0,0,,'every Kid Next Door Numbuh'\Nboogerhead father!
+Dialogue: 0,0:16:13.04,0:16:14.08,Default,,0,0,0,,Be brave, Tommy.
+Dialogue: 0,0:16:14.24,0:16:17.32,Default,,0,0,0,,Remember, The Kids Next Door\Nnever, ever quit.
+Dialogue: 0,0:16:18.72,0:16:20.48,Default,,0,0,0,,Or, do they?
+Dialogue: 0,0:16:24.28,0:16:27.28,Default,,0,0,0,,Congratulations are in order,\Nfather.
+Dialogue: 0,0:16:27.52,0:16:29.40,Default,,0,0,0,,Yes, my children.
+Dialogue: 0,0:16:29.88,0:16:33.60,Default,,0,0,0,,The Kids Next Door\Nare finished forever!
+Dialogue: 0,0:16:37.12,0:16:38.00,Default,,0,0,0,,Enough!
+Dialogue: 0,0:16:38.52,0:16:40.92,Default,,0,0,0,,Go clean out the animal pens.
+Dialogue: 0,0:16:41.04,0:16:44.04,Default,,0,0,0,,This place smells like\Na pooh museum!
+Dialogue: 0,0:16:44.40,0:16:45.68,Default,,0,0,0,,Awww!
+Dialogue: 0,0:16:45.88,0:16:47.36,Default,,0,0,0,,Oh, these kids today,
+Dialogue: 0,0:16:47.48,0:16:49.64,Default,,0,0,0,,always whining about getting pets,
+Dialogue: 0,0:16:49.76,0:16:51.56,Default,,0,0,0,,but do they clean up after them?
+Dialogue: 0,0:16:52.12,0:16:53.36,Default,,0,0,0,,Noo!
+Dialogue: 0,0:16:54.24,0:16:55.04,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:16:55.20,0:16:57.44,Default,,0,0,0,,They've forgotten the pail\Nand pooper-scooper.
+Dialogue: 0,0:16:57.88,0:16:59.08,Default,,0,0,0,,Delightful children,
+Dialogue: 0,0:16:59.24,0:17:01.24,Default,,0,0,0,,get back in here!
+Dialogue: 0,0:17:03.80,0:17:07.64,Default,,0,0,0,,I said, get in here now!
+Dialogue: 0,0:17:12.60,0:17:13.40,Default,,0,0,0,,Sheep?
+Dialogue: 0,0:17:13.52,0:17:14.72,Default,,0,0,0,,But... how?
+Dialogue: 0,0:17:14.84,0:17:16.68,Default,,0,0,0,,Surprise, boogerhead!
+Dialogue: 0,0:17:17.08,0:17:20.12,Default,,0,0,0,,I figured out how your\Ndumb machine works.
+Dialogue: 0,0:17:20.24,0:17:22.88,Default,,0,0,0,,You wanted the kids next door\Nto capture the code module
+Dialogue: 0,0:17:23.00,0:17:26.36,Default,,0,0,0,,because you altered it\Nto uplink with your computer,
+Dialogue: 0,0:17:26.48,0:17:29.08,Default,,0,0,0,,along with\NThe Kids Next Door's supercomputer.
+Dialogue: 0,0:17:29.20,0:17:30.72,Default,,0,0,0,,That way, your ray thingy would
+Dialogue: 0,0:17:30.84,0:17:32.20,Default,,0,0,0,,always know to animalise
+Dialogue: 0,0:17:32.32,0:17:34.80,Default,,0,0,0,,every active Kids Next Door memory.
+Dialogue: 0,0:17:34.92,0:17:38.56,Default,,0,0,0,,So, I did the simplest thing\Nin the world.
+Dialogue: 0,0:17:38.68,0:17:41.72,Default,,0,0,0,,I quit The Kids Next Door.
+Dialogue: 0,0:17:42.04,0:17:44.72,Default,,0,0,0,,Not bad, brat, but...
+Dialogue: 0,0:17:44.88,0:17:46.92,Default,,0,0,0,,Whoa, whoa, whoa, whoa.\NI am not finished yet.
+Dialogue: 0,0:17:47.04,0:17:49.04,Default,,0,0,0,,Jeez, get some manners,\Nwhy don't you?
+Dialogue: 0,0:17:49.16,0:17:49.96,Default,,0,0,0,,Now, where was I?
+Dialogue: 0,0:17:50.12,0:17:50.92,Default,,0,0,0,,Oh, yeah.
+Dialogue: 0,0:17:51.08,0:17:52.60,Default,,0,0,0,,I also figured out how to sign
+Dialogue: 0,0:17:52.72,0:17:55.12,Default,,0,0,0,,your snot-nosed kids\Ninto The Kids Next Door,
+Dialogue: 0,0:17:55.32,0:17:57.92,Default,,0,0,0,,so now, the only way\Nto get them back to normal
+Dialogue: 0,0:17:58.04,0:17:59.76,Default,,0,0,0,,is to shut off your stupid machine
+Dialogue: 0,0:17:59.88,0:18:03.04,Default,,0,0,0,,and turn every Kid Next Door\Nback to normal.
+Dialogue: 0,0:18:03.28,0:18:04.16,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:18:05.08,0:18:06.72,Default,,0,0,0,,So, what are you waiting for?
+Dialogue: 0,0:18:06.92,0:18:09.24,Default,,0,0,0,,Turn your kids\Nback to normal already.
+Dialogue: 0,0:18:09.48,0:18:10.40,Default,,0,0,0,,Nah.
+Dialogue: 0,0:18:10.92,0:18:13.84,Default,,0,0,0,,Those kids of mine\Nare really annoying.
+Dialogue: 0,0:18:14.24,0:18:17.60,Default,,0,0,0,,This sheep thing is\Nprobably an improvement.
+Dialogue: 0,0:18:17.84,0:18:20.36,Default,,0,0,0,,Man, you really are evil!
+Dialogue: 0,0:18:20.64,0:18:22.92,Default,,0,0,0,,Yes, I know.
+Dialogue: 0,0:18:25.52,0:18:26.32,Default,,0,0,0,,What?
+Dialogue: 0,0:18:30.04,0:18:32.16,Default,,0,0,0,,There's nowhere to run, Tommy!
+Dialogue: 0,0:18:35.28,0:18:36.12,Default,,0,0,0,,What the...
+Dialogue: 0,0:18:40.32,0:18:41.92,Default,,0,0,0,,Why, you mangy little... hey!
+Dialogue: 0,0:18:42.48,0:18:44.40,Default,,0,0,0,,Stop. No. Huh. What?
+Dialogue: 0,0:18:44.88,0:18:47.44,Default,,0,0,0,,Get... get off!
+Dialogue: 0,0:18:49.88,0:18:51.04,Default,,0,0,0,,That's it!
+Dialogue: 0,0:18:51.40,0:18:55.08,Default,,0,0,0,,That little meatball\Nhas caused me enough grief.
+Dialogue: 0,0:18:55.20,0:18:58.32,Default,,0,0,0,,This ends now!
+Dialogue: 0,0:18:59.52,0:19:01.68,Default,,0,0,0,,Hey, come on, come on.
+Dialogue: 0,0:19:02.32,0:19:03.16,Default,,0,0,0,,Got it.
+Dialogue: 0,0:19:06.24,0:19:08.12,Default,,0,0,0,,Well, that's... uh-oh.
+Dialogue: 0,0:19:11.68,0:19:12.68,Default,,0,0,0,,You!
+Dialogue: 0,0:19:13.08,0:19:15.68,Default,,0,0,0,,I will not be humiliated
+Dialogue: 0,0:19:15.80,0:19:17.48,Default,,0,0,0,,by the runt of the litter,
+Dialogue: 0,0:19:17.60,0:19:20.28,Default,,0,0,0,,and I am about to teach you
+Dialogue: 0,0:19:20.56,0:19:22.48,Default,,0,0,0,,a painful lesson.
+Dialogue: 0,0:19:22.96,0:19:23.92,Default,,0,0,0,,A lesson that's...
+Dialogue: 0,0:19:24.04,0:19:25.52,Default,,0,0,0,,Excuse me.\NCan I just say one thing?
+Dialogue: 0,0:19:25.64,0:19:26.44,Default,,0,0,0,,What?
+Dialogue: 0,0:19:27.04,0:19:30.04,Default,,0,0,0,,Welcome to The Kids Next Door!
+Dialogue: 0,0:19:30.40,0:19:32.08,Default,,0,0,0,,You... what did you...
+Dialogue: 0,0:19:44.76,0:19:46.72,Default,,0,0,0,,Well, that ought to teach you to
+Dialogue: 0,0:19:46.84,0:19:49.72,Default,,0,0,0,,never underestimate\NThe Kids Next Door!
+Dialogue: 0,0:20:10.60,0:20:12.72,Default,,0,0,0,,Hoagie, you're back!
+Dialogue: 0,0:20:16.16,0:20:19.12,Default,,0,0,0,,Are you sure there isn't\Nany way to reinstate Tommy?
+Dialogue: 0,0:20:19.40,0:20:21.40,Default,,0,0,0,,Yeah, my little brother\Nsaved us all.
+Dialogue: 0,0:20:21.52,0:20:22.60,Default,,0,0,0,,He should be one of us.
+Dialogue: 0,0:20:22.80,0:20:23.64,Default,,0,0,0,,Sorry, guys.
+Dialogue: 0,0:20:23.76,0:20:24.64,Default,,0,0,0,,It can't be done.
+Dialogue: 0,0:20:25.00,0:20:26.12,Default,,0,0,0,,All right, that's it.
+Dialogue: 0,0:20:26.24,0:20:28.48,Default,,0,0,0,,If Tommy's out, then I'm out.
+Dialogue: 0,0:20:29.40,0:20:31.68,Default,,0,0,0,,Are you sure you can't do something?
+Dialogue: 0,0:20:31.84,0:20:32.52,Default,,0,0,0,,No.
+Dialogue: 0,0:20:32.64,0:20:34.28,Default,,0,0,0,,- Anyone who takes their...\N- Hey!
+Dialogue: 0,0:20:34.48,0:20:37.88,Default,,0,0,0,,I just threatened to quit\NThe Kids Next Door!
+Dialogue: 0,0:20:38.00,0:20:40.24,Default,,0,0,0,,Yes, we heard you the first time.
+Dialogue: 0,0:20:40.52,0:20:42.56,Default,,0,0,0,,You were saying, Numbuh 362?
+Dialogue: 0,0:20:42.80,0:20:43.96,Default,,0,0,0,,Anyone who takes their booger
+Dialogue: 0,0:20:44.08,0:20:46.80,Default,,0,0,0,,out of the system is\Npermanently excluded from re-entry.
+Dialogue: 0,0:20:47.04,0:20:48.32,Default,,0,0,0,,It's a computer failsafe to
+Dialogue: 0,0:20:48.44,0:20:49.44,Default,,0,0,0,,prevent decommissioned teams
+Dialogue: 0,0:20:49.56,0:20:51.08,Default,,0,0,0,,from rehacking into our system.
+Dialogue: 0,0:20:51.32,0:20:53.16,Default,,0,0,0,,Well, that's just no fair!
+Dialogue: 0,0:20:53.28,0:20:54.68,Default,,0,0,0,,That's okay, Kuki.
+Dialogue: 0,0:20:54.80,0:20:56.88,Default,,0,0,0,,From now on, I work alone.
+Dialogue: 0,0:20:57.44,0:21:00.00,Default,,0,0,0,,I bring justice to kids\Nin my lonely quest
+Dialogue: 0,0:21:00.12,0:21:01.52,Default,,0,0,0,,to bring justice to kids.
+Dialogue: 0,0:21:02.00,0:21:03.96,Default,,0,0,0,,I'm a whisper...\Nwhispers in your ear...
+Dialogue: 0,0:21:04.08,0:21:06.04,Default,,0,0,0,,"ooh, he's good."
+Dialogue: 0,0:21:06.32,0:21:09.00,Default,,0,0,0,,If you Kids Next Door\Never need my assistance,
+Dialogue: 0,0:21:09.12,0:21:12.24,Default,,0,0,0,,I shall return to\Nsave you all over again,
+Dialogue: 0,0:21:12.36,0:21:13.68,Default,,0,0,0,,for I am...
+Dialogue: 0,0:21:13.96,0:21:15.24,Default,,0,0,0,,The Tommy!
+Dialogue: 0,0:21:23.60,0:21:25.00,Default,,0,0,0,,"I work alone.
+Dialogue: 0,0:21:25.16,0:21:26.64,Default,,0,0,0,,I am The Tommy."
+Dialogue: 0,0:21:27.64,0:21:30.60,Default,,0,0,0,,He is definitely your brother,\NNumbuh 2.
+Dialogue: 0,0:21:32.84,0:21:35.60,Default,,0,0,0,,Hey, what's that supposed to mean?
